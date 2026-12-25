@@ -22,7 +22,6 @@ export const COMPONENTS = {
 	JsonViewer: () => import("@repo/jsonviewer/JsonViewerContent"),
 	MonacoEditor: () => import("@repo/monaco"),
 
-	NotificationToolbarAction: () => import("@repo/notifications"),
 	DataForm: () => import("@repo/forms"),
 
 	KetrikAgent: () => import("./modules/ketrik-agent"),
