@@ -18,7 +18,6 @@ export const COMPONENTS = {
 	Chatbot: () => import("@repo/chatbot/chat"),
 	KnowledgeChatbot: () => import("@repo/chatbot/knowledge-chat"),
 	KnowledgeChat: () => import("@repo/chatbot/knowledge-chat"),
-	Chat: () => import("@repo/chat"),
 	JsonViewer: () => import("@repo/jsonviewer/JsonViewerContent"),
 	MonacoEditor: () => import("@repo/monaco"),
 
